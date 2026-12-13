@@ -191,6 +191,7 @@ const DOORS = [
   { name: "SPACE TRADING", desc: "Buy low, sell high, among the stars. Written in BASIC.", url: "https://github.com/roberjo/SpaceTradingGame" },
   { name: "SEC RECRUITING", desc: "College football recruiting sim with NIL deals. Text mode.", url: "https://github.com/roberjo/CFBRecruitsGame" },
   { name: "WORLD RADIO", desc: "Tune into 5,000+ live stations on a map. Not text mode. Sorry.", url: "https://roberjo.github.io/world-radio/" },
+  { name: "LAFAYETTE RPG", desc: "Who robbed the statue? A 16-bit small-town mystery. Beware of goose.", url: "https://roberjo.github.io/lafayette/" },
 ];
 
 /* ------------------------------------------------------------------ */
