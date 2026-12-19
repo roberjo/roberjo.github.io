@@ -454,7 +454,7 @@ export function createBBS(api) {
 
     switch (screen) {
       case "handle": {
-        const h = v.replace(/[^\w .\-]/g, "").slice(0, 18) || "guest";
+        const h = v.replace(/[^\w .-]/g, "").slice(0, 18) || "guest";
         store.set("bbs.handle", h);
         line(`${c("bbs-cyn", "Welcome to The Matrix,")} ${c("bbs-yel bbs-b", h)}${c("bbs-cyn", ".")}`);
         return mainMenu();

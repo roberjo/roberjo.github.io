@@ -539,7 +539,7 @@ dialog::backdrop { background: rgba(3, 6, 10, .55); backdrop-filter: blur(4px); 
 .shell[open] { animation: pop .18s var(--ease); }
 .shell .terminal { display: flex; flex-direction: column; height: min(560px, calc(100svh - 48px)); background: color-mix(in srgb, var(--surface) 94%, transparent); }
 .shell__out { flex: 1; overflow-y: auto; padding: 16px 18px 8px; font: 13.5px/1.7 var(--font-mono); }
-.sh-line { white-space: pre-wrap; word-break: break-word; }
+.sh-line { white-space: pre-wrap; overflow-wrap: anywhere; }
 .sh-pre { white-space: pre; overflow-x: auto; line-height: 1.15; }
 .sh-prompt { color: var(--accent); }
 .sh-cmd { color: var(--accent); }
