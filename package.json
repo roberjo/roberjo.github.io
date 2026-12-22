@@ -35,5 +35,10 @@
     "prettier": "^3.6.2",
     "stylelint": "^16.26.0",
     "stylelint-config-recommended": "^17.0.0"
+  },
+  "overrides": {
+    "htmlhint": {
+      "glob": "^14.0.6"
+    }
   }
 }
